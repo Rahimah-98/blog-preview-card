@@ -1,0 +1,97 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f4d04eff;
+  font-family: 'Figtree', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background: #fff;
+  width: 327px;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 10px 10px 0 #121212ff;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card:active {
+  border: 1px #121212ff solid;
+  box-shadow: 10px 10px 0 #121212ff;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 16px;
+}
+
+.tag {
+  background: #f4d04eff;
+  font-weight: 800;
+  font-size: 14px;
+  padding: 4px 12px;
+  border-radius: 4px;
+  display: inline-block;
+  margin-bottom: 12px;
+}
+
+.date {
+  font-size: 13px;
+  font-weight: 600;
+  color: #121212ff;
+  margin-bottom: 12px;
+}
+
+.author {
+  display: flex;
+  gap: 12px;
+}
+
+.author img {
+  width: 32px;
+  height: 32px;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 900;
+  color: #121212ff;
+  margin-bottom: 12px;
+}
+
+.description {
+  font-size: 14px;
+  color: hsl(0, 0%, 42%);
+  margin-bottom: 24px;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.author img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.author p {
+  font-size: 14px;
+  font-weight: 800;
+  color: #121212ff;
+  /* margin-bottom: 18px; */
+}
